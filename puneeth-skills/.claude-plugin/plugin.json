@@ -1,0 +1,25 @@
+{
+  "name": "puneeth-skills",
+  "skills": [
+    "./skills/engineering/project-kickstart",
+    "./skills/engineering/project-document",
+    "./skills/engineering/write-spec",
+    "./skills/engineering/tech-research",
+    "./skills/engineering/code-review",
+    "./skills/engineering/explain-my-build",
+    "./skills/engineering/git-flow",
+    "./skills/productivity/linkedin-post",
+    "./skills/productivity/polish-message",
+    "./skills/productivity/eod-report",
+    "./skills/productivity/blog-draft",
+    "./skills/productivity/capture-learning",
+    "./skills/productivity/dsa-drill",
+    "./skills/productivity/test-cases",
+    "./skills/engineering/tdd",
+    "./skills/engineering/diagnose",
+    "./skills/engineering/zoom-out",
+    "./skills/productivity/grill-me",
+    "./skills/productivity/caveman",
+    "./skills/productivity/write-a-skill"
+  ]
+}
